@@ -13,8 +13,7 @@ Repositório dedicado ao armazenamento das minhas resoluções de problemas na p
 
 ## 📂 Estrutura do Repositório
 
-Os problemas estão organizados em pastas que seguem as categorias oficiais da plataforma. Os arquivos individuais utilizam o padrão de nomenclatura `ID_Nome_do_Problema.py`. Além disso, dentro de cada categoria existem tabelas de progresso para facilitar a navegação.
-
+Os problemas estão organizados em pastas que seguem as categorias oficiais da plataforma. Os arquivos individuais utilizam o padrão de nomenclatura `ID_Nome_do_Problema.py`.
 ---
 
 ## 📚 Categorias
@@ -22,6 +21,7 @@ Os problemas estão organizados em pastas que seguem as categorias oficiais da p
 Clique em uma categoria para ver a tabela de progresso e as soluções dos problemas:
 
 * 🟢 [Iniciante](./iniciante/) - Conceitos básicos de entrada, saída e lógica condicional/repetição.
+* 📊 [SQL](./sql) - Consultas básicas até problemas complexos de análise de dados.
 
 
 Atualizado conforme novas categorias surgem.
