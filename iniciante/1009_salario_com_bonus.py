@@ -10,4 +10,7 @@ Data: Maio / 2026
 nome = input()
 sal_fixo = float(input())
 valor_vendas = float(input())
-print(f"TOTAL = R$ {sal_fixo + valor_vendas * 0.15:.2f}")
+
+total = sal_fixo + valor_vendas * 0.15
+
+print(f"TOTAL = R$ {total:.2f}")

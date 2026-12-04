@@ -10,5 +10,8 @@ Data: Maio / 2026
 num = int(input())
 quant_h = int(input())
 valor_h = float(input())
+
+sal = quant_h*valor_h
+
 print(f"NUMBER = {num}")
-print(f"SALARY = U$ {quant_h*valor_h:.2f}")
+print(f"SALARY = U$ {sal:.2f}")
