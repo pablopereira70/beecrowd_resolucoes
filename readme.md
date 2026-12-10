@@ -22,6 +22,7 @@ Clique em uma categoria para ver a tabela de progresso e as soluções dos probl
 
 * 🟢 [Iniciante](./iniciante/) - Conceitos básicos de entrada, saída e lógica condicional/repetição.
 * 📊 [SQL](./sql) - Consultas básicas até problemas complexos de análise de dados.
+* 🆎 [Strings](./strings/) - Manipulação de textos, caracteres, subcadeias, cifras e formatação.
 
 
 Atualizado conforme novas categorias surgem.
