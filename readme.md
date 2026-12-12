@@ -2,19 +2,9 @@
 
 Repositório dedicado ao armazenamento das minhas resoluções de problemas na plataforma [Beecrowd](https://judge.beecrowd.com/pt). O objetivo principal deste espaço é o treinamento contínuo de lógica de programação, estruturas de dados e algoritmos complexos.
 
----
-
-## 🛠️ Tecnologias Utilizadas
-
-* **Linguagens:** Python 3.13 🐍
-* **Editor:** VS Code
-
----
-
 ## 📂 Estrutura do Repositório
 
 Os problemas estão organizados em pastas que seguem as categorias oficiais da plataforma. Os arquivos individuais utilizam o padrão de nomenclatura `ID_Nome_do_Problema.py`.
----
 
 ## 📚 Categorias
 
@@ -27,8 +17,6 @@ Clique em uma categoria para ver a tabela de progresso e as soluções dos probl
 
 
 Atualizado conforme novas categorias surgem.
-
----
 
 ## 🔗 Meu Perfil Beecrowd
 
